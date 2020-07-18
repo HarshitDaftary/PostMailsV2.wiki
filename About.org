@@ -1,0 +1,46 @@
+** Indian Mails
+
+Current Post Offices have less work of mails with compare to that was in past. This is due to email revolution. Most of communication occurs via email or sms or other software medium. Many commercial sectors rely on emails as proof of document rather than a printed document. Although there are still many communications occur via post, they can be revolutionised or optimised.
+
+According to News channels, POST department is making loss in their traditional work of transferring mails. Currently they are earning money by other ways (that is not current topic of discussion so not mentioning here). There is still a huge scope of earning money for Indian post department.
+
+I am Harshit Daftary. A Project Manager in software company. I communicate with clients to understand their problem statement and get solution developed for them.
+
+Below is the detailed documentation of how we can take POST department to higher stage of service and income.
+
+** Why NOT post mails?
+
+This is general observation of why we less use post mails.
+
+It takes too much time to deliver if sender and receiver are too far. For ex. It takes 2 days to reach a post card from Morbi to Mumbai.
+
+It is Paid service. Although it would be taking very small amount to purchase a ticket, it is not free. India prefers free stuff.
+
+If we need to send a creative post card, for example a birthday card with that person’s photo and custom text etc. It takes too much time to draw, edit and print card and then send it via MAIL.
+
+** What IF we change post mails to ...
+
+- A secure email service
+Currently most people are using Gmail, Outlook or Yahoo mail service, which are foreign companies and they steal data.
+What if we create our own email service by POST department ? It will be controlled by Indian Government and will be secure so no chance of data leaking.
+By nature email service is quick and reliable so no risk on this feature.
+
+- Virtual to Physical Mail service:
+Most of people use Mails and currier service to send important document like college certificate, Payment Slip or Invoices etc. If I send such document from Bihar to Kerala, that will take weeks. Plus packaging also needs too much protections and instructions etc.
+What if we provide a printing and sending service. For ex. my college has to send certificates to 1000 students, they will send soft copy of the certificate to post office department and relevant town’s post office will take printout and deliver physical document to the receiver’s place. Of course post office will charge sender for various options as listed below
+1. Print type ( colour or black and white )
+1. Paper size ( A4 etc )
+1. Paper type ( Glossy , ruff, butter paper etc. )
+1. Print type ( two sided, single sided etc )
+
+- Physical to Virtual Mail service:
+There are many places where internet access or computer access is challenging like North East states.
+What if we provide a scanning and sending service. For ex. someone from Manipur wants to send message to his relative at Gujarat, he can go to post office with his written letter, the post office of Manipur will scan the paper and send it to receiver by email. At receiver side, based on preference he will receive the document as printed copy or as soft copy.
+
+- Document safe storage service:
+Many rural population forget or miss their important document. Unfortunately government has slow and very complex system to get another copy of a document
+We can develop a storage system that will store original document of a person and also scan it. The person can use that scanned copy for any legal procedures. There are no chance of missing or destroying that legal copy.
+
+- Smart Application service:
+Government application requires too many documents. For ex: Driving licence, marriage certificate, Passport application, Loan application.
+If a user has scanned all his document in our storage service, then he just need to select an application from our website or mobile app and within couple of seconds the application department can get all his documents from POST department.
